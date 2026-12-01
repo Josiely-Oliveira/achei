@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "796722791854",
+    "project_id": "achei-ifsp",
+    "storage_bucket": "achei-ifsp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:796722791854:android:e96e9d12cacdc7fa1b743f",
+        "android_client_info": {
+          "package_name": "com.example.achei_ifsp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkEmiP5cfiDaD1jkNhaY90UGUo-zhTtio"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
